@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>StudyFlow | Student Task Planner</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Welcome Screen -->
+    <section class="welcome-screen" id="welcomeScreen">
+
+        <div class="welcome-content">
+
+            <span class="welcome-tag">YOUR PERSONAL STUDY SPACE</span>
+
+            <h1>Welcome to <span>StudyFlow.</span></h1>
+
+            <p class="welcome-text">
+                Plan smarter, stay organized, and take control of your studies.
+                Everything you need to manage your academic tasks in one place.
+            </p>
+
+            <div class="features">
+
+                <div class="feature-card">
+                    <h3>Task Management</h3>
+                    <p>Add, complete and manage your daily study tasks.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Deadline Tracking</h3>
+                    <p>Set deadlines and keep track of important dates.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Subject Organization</h3>
+                    <p>Organize your assignments by different subjects.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Progress Tracking</h3>
+                    <p>Monitor your completed and pending tasks.</p>
+                </div>
+
+                <div class="feature-card">
+                    <h3>Automatic Saving</h3>
+                    <p>Your tasks stay saved even after refreshing.</p>
+                </div>
+
+            </div>
+
+            <button id="getStartedBtn" class="start-btn">
+                Get Started →
+            </button>
+
+            <p class="welcome-footer">Made for better learning and productivity.</p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Main Planner -->
+    <div class="container" id="plannerApp" hidden>
+
+        <header>
+            <h1>StudyFlow</h1>
+            <p>Organize your studies. Stay productive.</p>
+        </header>
+
+        <section class="task-form">
+            <h2>Add New Task</h2>
+
+            <input type="text" id="taskInput" placeholder="Enter task title">
+
+            <textarea id="descriptionInput"
+                placeholder="Write project or task description..."></textarea>
+
+            <select id="subjectInput">
+                <option value="">Select Subject</option>
+                <option>Computer Science</option>
+                <option>Mathematics</option>
+                <option>English</option>
+                <option>Physics</option>
+                <option>Other</option>
+            </select>
+
+            <label for="dateInput">Deadline</label>
+            <input type="date" id="dateInput">
+
+            <button id="addTaskBtn">Add Task</button>
+        </section>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="stat-card">
+                <h3>Total Tasks</h3>
+                <p id="totalTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Completed</h3>
+                <p id="completedTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Pending</h3>
+                <p id="pendingTasks">0</p>
+            </div>
+
+            <div class="stat-card">
+                <h3>Progress</h3>
+                <p id="progress">0%</p>
+            </div>
+
+        </section>
+
+        <!-- Task List -->
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="pending">Pending</button>
+                <button class="filter-btn" data-filter="completed">Completed</button>
+            </div>
+
+            <div id="taskList"></div>
+
+        </section>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
